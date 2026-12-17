@@ -4,8 +4,8 @@
 from pathlib import Path
 
 ENTRY = (
-    "It is 2 AM, that is your fourth visit, and the hummus has seen things it "
-    "cannot unsee."
+    "It is 2 AM, that makes four visits, and the eggs have asked me to stop "
+    "enabling you."
 )
 
 
